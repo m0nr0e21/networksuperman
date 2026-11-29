@@ -59,7 +59,8 @@ I know how to make your infrastructure more secure
   
 ---
 ### Public speaking
-#### Выступление на юбилейном Standoff 17 на тему Exposure Management
+#### Выступление на юбилейном Standoff 17 на тему Exposure Management. 
+[link](https://youtu.be/Zk16lMiMaWw?si=h6X6a_C-ASTtT9c_). 
 
 <img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/standoff-speaker.jpg" width="800" height="700">  
 
