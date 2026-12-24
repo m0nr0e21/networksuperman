@@ -88,7 +88,7 @@ I know how to make your infrastructure more secure
 
 ### Первое место на курсе Пентестер от CyberED  
 
-<img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/cybered.png" 
+<img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/cybered.png"> 
 
 ### Первое место в рейтинге Kraken Academy
 
