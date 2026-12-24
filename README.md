@@ -1,8 +1,8 @@
 Hi, my name is Igor Panarin, also known as m0nr0e21 - a white-hat hacker with over 15 years of experience in information security, specializing in red teaming and penetration testing.
 
-Founder & Captain of CrowCrew | White Hat Hacker Team 
+Founder & Captain of Vantage Team | White Hat Hacker Team 
 
-CrowCrew - We See What Others Miss  
+Vantage Team - We See What Others Miss  
 
 ---
 Positive Hack Camp Expert  
