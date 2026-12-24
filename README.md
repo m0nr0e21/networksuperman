@@ -90,10 +90,6 @@ I know how to make your infrastructure more secure
 
 <img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/cybered.png"> 
 
-### Первое место в рейтинге Kraken Academy
-
-<img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/photo_2026-01-04_15-53-54.jpg" width="700" height="600">
-
 ### Заняли командой 14 место на Avito CTF
 
 <img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/photo_2026-07-19_18-05-17.jpg">
