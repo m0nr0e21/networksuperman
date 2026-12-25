@@ -78,13 +78,17 @@ I know how to make your infrastructure more secure
 
 [HackTheBox](https://app.hackthebox.com/users/1197700)  
 
-### Первое место в Зале славы CyberCamp  
-
-<img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/cybercamp.png" width="600" height="700">   
-
 ### Первое место на Standoff  
 
 <img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/2026-01-06_03-44-01.png" width="700" height="600">
+
+### Standoff 2026  
+
+<img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/Standoff.png">  
+
+### Первое место в Зале славы CyberCamp  
+
+<img src="https://github.com/m0nr0e21/networksuperman/blob/main/img/cybercamp.png" width="600" height="700">   
 
 ### Первое место на курсе Пентестер от CyberED  
 
